@@ -20,6 +20,7 @@ from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, Upda
 from homeassistant.util import dt as dt_util
 
 from .ble import (
+    AukConnectionError,
     AukError,
     AukLink,
     AukSession,
